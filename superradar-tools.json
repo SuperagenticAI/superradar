@@ -1,14 +1,43 @@
 {
-  "updatedAt": "2026-12-04T05:54:44Z",
+  "updatedAt": "2026-12-05T05:49:03Z",
   "featuredWeekLabel": "30 November–6 December 2026",
   "featuredToolIds": [
     "amazon-ergo",
+    "qwen4-35b-a3b",
     "minimax-m4",
     "gemini-4-live",
-    "aws-greenlight",
-    "spring-ai-agent"
+    "aws-greenlight"
   ],
   "tools": [
+    {
+      "id": "qwen4-35b-a3b",
+      "name": "Qwen4-35B-A3B",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "highlighted": true,
+      "releaseDate": "2026-12-04",
+      "description": "Alibaba Qwen's first open-weight Qwen4 model (4 Dec 2026, Apache 2.0): a natively multimodal mixture-of-experts with about 35B parameters and about 3.8B active per token, plus a 20.5B per-layer n-gram embedding table, taking text, image and video input with a native 1M-token context. Hybrid Gated DeltaNet and Qwen Sparse Attention layers, adjustable reasoning effort (xhigh, high, low, off) and an MTP drafter, shipped in BF16, FP8, GGUF and MLX checkpoints with day-0 support in transformers, llama.cpp, vLLM, SGLang and MLX, sized for local and on-device agent work.",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Open Source",
+      "websiteUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "githubUrl": "https://github.com/QwenLM/Qwen",
+      "country": "CN",
+      "logoUrl": "https://github.com/QwenLM.png",
+      "tags": [
+        "qwen4",
+        "alibaba",
+        "open-weights",
+        "moe",
+        "multimodal",
+        "1m-context",
+        "on-device",
+        "apache-2.0",
+        "first-party"
+      ],
+      "icon": "Brain"
+    },
     {
       "id": "minimax-m4",
       "name": "MiniMax M4",

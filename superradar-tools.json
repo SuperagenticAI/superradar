@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-05T05:49:03Z",
-  "featuredWeekLabel": "30 November–6 December 2026",
+  "updatedAt": "2026-12-10T05:52:45Z",
+  "featuredWeekLabel": "7–13 December 2026",
   "featuredToolIds": [
-    "amazon-ergo",
+    "muse-ember",
+    "langsmith-managed-agents",
+    "jetbrains-kite",
     "qwen4-35b-a3b",
-    "minimax-m4",
-    "gemini-4-live",
-    "aws-greenlight"
+    "minimax-m4"
   ],
   "tools": [
     {
@@ -11009,17 +11009,17 @@
     },
     {
       "id": "muse-ember",
-      "name": "Muse Ember",
+      "name": "Muse Ember 1.1",
       "state": "Trial",
       "new": true,
       "trending": true,
       "highlighted": true,
-      "releaseDate": "2026-11-09",
-      "description": "Meta Superintelligence Labs' smallest and most efficient model (9 Nov 2026), built for the work agents repeat all day: tool calls, coding subtasks, routing, extraction, and long document parsing. Text, image, audio, and video input, 1M context, up to 512K output, Responses API support, and $0.10/$0.50 per million tokens; Meta reports it matches Claude Haiku 5.5 on the Artificial Analysis Index at about a third of the cost. Available as muse-ember-1.0 on the Meta Model API and Muse Code, designed to pair with Muse Wonder as a subagent.",
+      "releaseDate": "2026-12-08",
+      "description": "Meta Superintelligence Labs' smallest and most efficient model, built for the work agents repeat all day: tool calls, coding subtasks, routing, extraction, and long document parsing, designed to run as a subagent under Muse Wonder. Muse Ember 1.1 (8 Dec 2026) improves agents, coding, and multimodal work at about half the cost per task of 1.0, scoring 41 on the Artificial Analysis Index (1.0: 36, Claude Haiku 5.5: 37) and 54.0 on Terminal-Bench 4.1-AA, with input and output prices cut 30%, cached input reads cut 50%, and the long-context premium removed; first released 9 Nov 2026 with 1M context on the Meta Model API and Muse Code.",
       "category": "Foundational Models",
       "layer": "Models",
       "sourceType": "Closed Source",
-      "websiteUrl": "https://research.meta.ai/blog/muse-ember",
+      "websiteUrl": "https://research.meta.ai/blog/muse-ember-1-1",
       "country": "US",
       "logoUrl": "https://github.com/meta-llama.png",
       "tags": [
@@ -11028,7 +11028,8 @@
         "meta-model-api",
         "muse-code",
         "subagent",
-        "low-cost"
+        "low-cost",
+        "muse-ember-1-1"
       ],
       "icon": "Zap"
     },
@@ -11693,6 +11694,53 @@
         "first-party"
       ],
       "icon": "Blocks"
+    },
+    {
+      "id": "langsmith-managed-agents",
+      "name": "LangSmith Managed Agents",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-09",
+      "description": "LangChain's platform for building, deploying, and improving persistent background agents (9 Dec 2026): prototype in LangSmith Studio with natural language, extend in Python or TypeScript, connect agents to Slack and Gmail, use any model provider with deterministic guardrails on sensitive actions, and run on LangSmith Cloud, BYOC private cloud, or self-hosted.",
+      "category": "Agent Frameworks",
+      "layer": "Frameworks",
+      "sourceType": "Commercial",
+      "websiteUrl": "https://www.langchain.com/blog/langsmith-managed-agents",
+      "country": "US",
+      "logoUrl": "https://github.com/langchain-ai.png",
+      "tags": [
+        "langsmith",
+        "langchain",
+        "managed-agents",
+        "persistent-agents",
+        "byoc",
+        "self-hosted"
+      ],
+      "icon": "Bot"
+    },
+    {
+      "id": "jetbrains-kite",
+      "name": "JetBrains Kite",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-09",
+      "description": "JetBrains' proactive AI agent in Slack for software teams, part of Air (Early Access, 9 Dec 2026): learns team context from repositories, channels, and issue trackers with shared memory, acts on signals and recurring duties, and takes threads to pull requests on its own cloud computer using the Junie, Claude Code, or Codex harness chosen in Air; JetBrains says it does 1 in 5 merged PRs in its own repository.",
+      "category": "Coding Agents",
+      "layer": "Coding",
+      "sourceType": "Commercial",
+      "websiteUrl": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/",
+      "logoUrl": "https://github.com/jetbrains.png",
+      "tags": [
+        "jetbrains",
+        "air",
+        "slack",
+        "team-agent",
+        "junie",
+        "early-access"
+      ],
+      "icon": "Bot"
     }
   ],
   "toolRepositories": {
@@ -13882,6 +13930,10 @@
     "genie-4": {
       "repo": "https://github.com/google-gemini",
       "docs": "https://aistudio.google.com/docs/models/genie-4"
+    },
+    "jetbrains-kite": {
+      "repo": "https://github.com/jetbrains",
+      "docs": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/"
     }
   }
 }

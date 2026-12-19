@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-10T05:52:45Z",
-  "featuredWeekLabel": "7–13 December 2026",
+  "updatedAt": "2026-12-19T05:56:25Z",
+  "featuredWeekLabel": "14–20 December 2026",
   "featuredToolIds": [
-    "muse-ember",
-    "langsmith-managed-agents",
-    "jetbrains-kite",
-    "qwen4-35b-a3b",
-    "minimax-m4"
+    "gpt-6-3-astra",
+    "gemini-helium",
+    "mistral-5",
+    "intellect-4",
+    "nanocode"
   ],
   "tools": [
     {
@@ -2866,21 +2866,20 @@
       "name": "DeepSeek-V4.1-Flash",
       "state": "Adopt",
       "highlighted": true,
-      "description": "DeepSeek's flagship Flash model line, now at V4.1-Flash-1017 (17 Oct 2026), a minor update to V4.1-Flash (10 Sep 2026) with stronger reasoning, coding, agentic, and vision results (DeepSWE v1.1 77.0, Terminal-Bench 4.0 42.3) plus faster task completion and shorter outputs at the same deepseek-flash API price; MIT open weights with image input and a 1M-token context on Hugging Face and ModelScope, tuned for DeepSeek Harness, and launched alongside public Search and Fetch APIs at $0.75 per 1,000 calls.",
+      "description": "DeepSeek's flagship Flash model line, now at V4.1-Flash-1214 (14 Dec 2026): 763B MIT open-weight multimodal MoE with 1M context, parallel tool calls, and long-horizon computer-use capabilities (61.1 on Terminal-Bench 4.1, 46.5 on Terminal-Bench Science) across Web, API, and Hugging Face.",
       "category": "Foundational Models",
       "layer": "Models",
       "sourceType": "Open Weights",
-      "websiteUrl": "https://api-docs.deepseek.com/news/news261017",
-      "githubUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "websiteUrl": "https://api-docs.deepseek.com/news/news261214.md",
+      "githubUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "country": "CN",
       "logoUrl": "https://github.com/deepseek-ai.png",
       "tags": [
         "deepseek-v4-1-flash",
-        "v4-1-flash-1017",
-        "v4-flash",
-        "price-performance",
+        "v4-1-flash-1214",
         "1m-context",
         "agentic",
+        "computer-use",
         "open-weights",
         "mit-license",
         "moe",
@@ -2889,9 +2888,9 @@
       "icon": "Brain",
       "trending": true,
       "new": true,
-      "releaseDate": "2026-10-17",
-      "weeklyHighlight": "V4.1-Flash-1017: MIT open weights, DeepSWE 77.0 and Terminal-Bench 4.0 42.3 at Flash prices",
-      "lastUpdate": "2026-10-17"
+      "releaseDate": "2026-12-14",
+      "weeklyHighlight": "V4.1-Flash-1214: 763B MIT open weights with parallel tool calls and computer-use upgrades",
+      "lastUpdate": "2026-12-14"
     },
     {
       "id": "qwen",
@@ -7382,27 +7381,28 @@
     },
     {
       "id": "muse-glimmer",
-      "name": "Muse Glimmer 30B",
+      "name": "Muse Glimmer 1.5",
       "state": "Trial",
       "highlighted": true,
       "trending": true,
       "new": true,
-      "releaseDate": "2026-08-11",
-      "description": "Meta Superintelligence Labs 30B Apache-2.0 multimodal agentic model distilled from Muse Spark for local deployment. Runs on a single 24 GB GPU (~4-bit); 76.0% SWE-bench Verified, 51.2% SWE-bench Pro, 75.5 MCP Atlas. Ships BF16 weights, k-quants, a DFlash speculative-decoding drafter (233 tok/s on RTX 5090), and a perception encoder.",
+      "releaseDate": "2026-12-18",
+      "description": "Meta Superintelligence Labs' 30B dense multimodal local agentic and coding model (Muse Glimmer 1.5, 18 Dec 2026): runs on a single consumer GPU on Mac or PC with stronger agentic reasoning, fewer tool calls, DFlash-2 speculative drafters, quantized variants, and the open-source muse-inference runtime on GitHub.",
       "category": "Foundational Models",
       "layer": "Models",
       "sourceType": "Open Weights",
-      "websiteUrl": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
-      "githubUrl": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
+      "websiteUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "githubUrl": "https://github.com/meta-models/muse-inference",
       "country": "US",
       "logoUrl": "https://github.com/meta-llama.png",
       "tags": [
         "muse-glimmer",
+        "muse-glimmer-1-5",
         "30b",
-        "apache-2",
         "local-agents",
         "open-weights",
-        "dflash",
+        "dflash-2",
+        "muse-inference",
         "multimodal"
       ],
       "icon": "Brain"
@@ -11741,6 +11741,234 @@
         "early-access"
       ],
       "icon": "Bot"
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "state": "Adopt",
+      "new": true,
+      "trending": true,
+      "highlighted": true,
+      "releaseDate": "2026-12-11",
+      "description": "OpenAI's flagship model (11 Dec 2026) for coding, visual design, and long-horizon professional work: 67.3% on Terminal-Bench 4.1, 89.6% on Vals Code Migration, native audio and video perception, persistent mode for up to 24 hours of autonomous work, 1.05M context, and 25% faster API serving as gpt-6.3-astra ($8 input / $40 output per 1M tokens).",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Closed Source",
+      "websiteUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "logoUrl": "https://openai.com/favicon.ico",
+      "country": "US",
+      "tags": [
+        "openai",
+        "gpt-6.3",
+        "astra",
+        "frontier",
+        "coding",
+        "agents",
+        "multimodal"
+      ],
+      "icon": "Brain"
+    },
+    {
+      "id": "openai-skydive",
+      "name": "OpenAI Skydive",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-14",
+      "description": "OpenAI's real-time computer-use interface in the ChatGPT desktop app (macOS 14 Dec, Windows 18 Dec 2026) that turns voice or text instructions into live desktop actions across apps at over 10x the speed of prior ChatGPT computer-use capabilities.",
+      "category": "Web, Browser & API",
+      "layer": "Frameworks",
+      "sourceType": "Closed Source",
+      "websiteUrl": "https://openai.com/index/meet-skydive/",
+      "logoUrl": "https://openai.com/favicon.ico",
+      "country": "US",
+      "tags": [
+        "openai",
+        "skydive",
+        "computer-use",
+        "desktop-agent",
+        "voice"
+      ],
+      "icon": "Bot"
+    },
+    {
+      "id": "gemini-decision-2",
+      "name": "Gemini Decision 2",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-15",
+      "description": "Google DeepMind's frontier multimodal decision model (15 Dec 2026) for agent routing, classification, and tool selection: +13 points on the Artificial Analysis Decision Index with native text, image, audio, video, and PDF support, faster than Decision 1 at $0.10 per 1M input tokens in Google AI Studio and Gemini API.",
+      "category": "Model Serving",
+      "layer": "AgentOps",
+      "sourceType": "Closed Source",
+      "websiteUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "logoUrl": "https://github.com/google-gemini.png",
+      "country": "US",
+      "tags": [
+        "google",
+        "gemini",
+        "decision-model",
+        "routing",
+        "tool-selection",
+        "multimodal"
+      ],
+      "icon": "Zap"
+    },
+    {
+      "id": "nanocode",
+      "name": "Nanocode 1.0",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "highlighted": true,
+      "releaseDate": "2026-12-15",
+      "description": "Paradigm's open-source durable agent harness in Rust compiling to TypeScript and WASM (15 Dec 2026): runs frontier coding agents (Codex, Claude, Antigravity, Pi) in the cloud with append-only database session logs, Code Mode tool composition, and lazy WASM sandboxes under Apache 2.0.",
+      "category": "Coding Agents",
+      "layer": "Coding",
+      "sourceType": "Open Source",
+      "websiteUrl": "https://www.paradigm.xyz/writing/nanocode",
+      "githubUrl": "https://github.com/nanocodexyz/nanocode",
+      "country": "US",
+      "tags": [
+        "paradigm",
+        "nanocode",
+        "agent-harness",
+        "rust",
+        "wasm",
+        "durable-agents",
+        "code-mode"
+      ],
+      "icon": "Terminal"
+    },
+    {
+      "id": "sakana-code",
+      "name": "Sakana Code",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-15",
+      "description": "Sakana AI's extensible open-source coding agent (15 Dec 2026) with a Rust core and CLI under Apache 2.0 plus a desktop app, paired with Fugu Max v2 for multi-agent dispatch and cost-efficient software engineering.",
+      "category": "Coding Agents",
+      "layer": "Coding",
+      "sourceType": "Open Source",
+      "websiteUrl": "https://sakana.ai/sakana-code-release/",
+      "githubUrl": "https://github.com/SakanaAI/SakanaCode",
+      "country": "JP",
+      "tags": [
+        "sakana-ai",
+        "sakana-code",
+        "fugu-max-v2",
+        "coding-agent",
+        "rust",
+        "apache-2"
+      ],
+      "icon": "Terminal"
+    },
+    {
+      "id": "gemini-titanium",
+      "name": "Gemini Titanium",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-16",
+      "description": "Google DeepMind's frontier cybersecurity model (16 Dec 2026) for vulnerability discovery, exploitation, patching, reverse engineering, and AI red teaming, available to vetted defenders through the Fairwind Beacon tier.",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Closed Source",
+      "websiteUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "logoUrl": "https://github.com/google-gemini.png",
+      "country": "US",
+      "tags": [
+        "google",
+        "gemini",
+        "titanium",
+        "cybersecurity",
+        "fairwind",
+        "red-teaming"
+      ],
+      "icon": "Shield"
+    },
+    {
+      "id": "mistral-5",
+      "name": "Mistral 5 (Nano & Flash)",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "highlighted": true,
+      "releaseDate": "2026-12-17",
+      "description": "Mistral AI's open-weight MoE preview family co-developed with NVIDIA and the Nemotron Coalition (17 Dec 2026): Mistral 5 Nano (95B total, 7B active, single Hopper GPU) and Mistral 5 Flash (422B total, 24B active, 40.4 AA Intelligence Index), with 1M context and strong agentic cyber defense on Hugging Face and Mistral API.",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Open Weights",
+      "websiteUrl": "https://mistral.ai/news/mistral-5/",
+      "githubUrl": "https://huggingface.co/collections/mistralai/mistral-5",
+      "logoUrl": "https://avatars.githubusercontent.com/u/132372032?s=200&v=4",
+      "country": "FR",
+      "tags": [
+        "mistral",
+        "mistral-5",
+        "nemochonk",
+        "nvidia",
+        "moe",
+        "open-weights",
+        "1m-context",
+        "sovereign-ai"
+      ],
+      "icon": "Brain"
+    },
+    {
+      "id": "gemini-helium",
+      "name": "Gemini Helium",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "highlighted": true,
+      "releaseDate": "2026-12-18",
+      "description": "Google DeepMind's fast, cost-efficient Gemini model (18 Dec 2026) built for high-volume coding and multi-step agentic workflows: uses over 40% fewer output tokens than Gemini Hydrogen and cuts live coding costs by up to 30%, live in the Gemini API and Google AI Studio.",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Closed Source",
+      "websiteUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "logoUrl": "https://www.gstatic.com/lamda/images/gemini_sparkle_v002_d4735304ff6292a690345.svg",
+      "country": "US",
+      "tags": [
+        "google",
+        "gemini",
+        "helium",
+        "fast",
+        "coding",
+        "agents",
+        "gemini-api"
+      ],
+      "icon": "Zap"
+    },
+    {
+      "id": "intellect-4",
+      "name": "INTELLECT-4",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "highlighted": true,
+      "releaseDate": "2026-12-18",
+      "description": "Prime Intellect's 284B-parameter MoE (13B active, 1M context, 18 Dec 2026) post-trained from DeepSeek-V4-Flash natively as a recursive language model (RLM) for long-horizon multi-agent work with Prime Agent; open weights on Hugging Face alongside prime-rl and verifiers.",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Open Weights",
+      "websiteUrl": "https://www.primeintellect.ai/blog/intellect-4",
+      "githubUrl": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+      "logoUrl": "https://github.com/PrimeIntellect-ai.png",
+      "country": "US",
+      "tags": [
+        "prime-intellect",
+        "intellect-4",
+        "rlm",
+        "open-weights",
+        "moe",
+        "long-horizon",
+        "agents"
+      ],
+      "icon": "Brain"
     }
   ],
   "toolRepositories": {
@@ -12109,8 +12337,8 @@
       "docs": "https://x.ai/news/grok-code-fast-1"
     },
     "deepseek": {
-      "repo": "https://github.com/deepseek-ai/deepseek-recipe",
-      "docs": "https://api-docs.deepseek.com/news/news261017"
+      "repo": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "docs": "https://api-docs.deepseek.com/news/news261214.md"
     },
     "turbopuffer": {
       "repo": null,
@@ -13138,8 +13366,8 @@
       "docs": "https://forum.cursor.com/t/introducing-grok-bot/168053"
     },
     "muse-glimmer": {
-      "repo": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
-      "docs": "https://huggingface.co/meta-models/Muse-Glimmer-30B"
+      "repo": "https://github.com/meta-models/muse-inference",
+      "docs": "https://research.meta.ai/blog/muse-glimmer-1-5"
     },
     "chroma-foundation": {
       "repo": "https://github.com/chroma-core/chroma",
@@ -13934,6 +14162,22 @@
     "jetbrains-kite": {
       "repo": "https://github.com/jetbrains",
       "docs": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/"
+    },
+    "nanocode": {
+      "repo": "https://github.com/nanocodexyz/nanocode",
+      "docs": "https://www.paradigm.xyz/writing/nanocode"
+    },
+    "sakana-code": {
+      "repo": "https://github.com/SakanaAI/SakanaCode",
+      "docs": "https://sakana.ai/sakana-code-release/"
+    },
+    "mistral-5": {
+      "repo": "https://huggingface.co/collections/mistralai/mistral-5",
+      "docs": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+    },
+    "intellect-4": {
+      "repo": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+      "docs": "https://www.primeintellect.ai/blog/intellect-4"
     }
   }
 }

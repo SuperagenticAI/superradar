@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-19T05:56:25Z",
+  "updatedAt": "2026-12-20T05:52:54Z",
   "featuredWeekLabel": "14–20 December 2026",
   "featuredToolIds": [
     "gpt-6-3-astra",
     "gemini-helium",
     "mistral-5",
-    "intellect-4",
-    "nanocode"
+    "nemotron-cascade-3",
+    "intellect-4"
   ],
   "tools": [
     {
@@ -11969,6 +11969,133 @@
         "agents"
       ],
       "icon": "Brain"
+    },
+    {
+      "id": "nemotron-cascade-3",
+      "name": "Nemotron-Labs Cascade-3",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "highlighted": true,
+      "releaseDate": "2026-12-18",
+      "description": "NVIDIA's open-weight 30B MoE (3B active, hybrid Mamba-MoE-attention, 1M context, 18 Dec 2026) post-trained with Cascade RL and multi-domain on-policy distillation across nearly 1M environments for agentic coding: 85.3 on Terminal-Bench 2.1, 75.7 on SWE-bench Verified, and 74.5 on CyberGym under OpenMDW 1.1.",
+      "category": "Coding Models",
+      "layer": "Coding",
+      "sourceType": "Open Weights",
+      "websiteUrl": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+      "githubUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "logoUrl": "https://github.com/NVIDIA.png",
+      "country": "US",
+      "tags": [
+        "nvidia",
+        "nemotron",
+        "cascade-3",
+        "open-weights",
+        "moe",
+        "coding-model",
+        "agentic-coding"
+      ],
+      "icon": "Code"
+    },
+    {
+      "id": "langchain-raven-1",
+      "name": "LangChain raven-1",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-16",
+      "description": "LangChain's specialized Trajectory Model (16 Dec 2026) for continuous production evaluation of agent trajectories up to 5M tokens: answers yes/no, multiple-choice, and scoring questions with probabilities and evidence spans, reaching ~90% of Claude Opus 5.5 eval accuracy at ~450x lower cost via LangSmith and Vercel AI Gateway.",
+      "category": "Evaluation",
+      "layer": "AgentOps",
+      "sourceType": "Commercial",
+      "websiteUrl": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+      "logoUrl": "https://github.com/langchain-ai.png",
+      "country": "US",
+      "tags": [
+        "langchain",
+        "raven-1",
+        "evaluation",
+        "trajectory-model",
+        "langsmith",
+        "observability"
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "id": "perplexity-hydra-1-flash",
+      "name": "Perplexity Hydra 1 Flash",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-16",
+      "description": "Perplexity's 321B-parameter MoE open-weight research model (MIT license, 16 Dec 2026) post-trained from GLM-5.3-Flash with asynchronous multi-agent reinforcement learning across 12,000 sandboxes; ships with an open-source Apache-2.0 Rust harness and CLI (perplexityai/hydra) plus 1M-context API serving.",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Open Weights",
+      "websiteUrl": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "githubUrl": "https://github.com/perplexityai/hydra",
+      "logoUrl": "https://github.com/perplexityai.png",
+      "country": "US",
+      "tags": [
+        "perplexity",
+        "hydra",
+        "open-weights",
+        "moe",
+        "multi-agent-rl",
+        "deep-research"
+      ],
+      "icon": "Brain"
+    },
+    {
+      "id": "nvidia-noca",
+      "name": "NVIDIA Open Computer Agent (NOCA)",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-16",
+      "description": "NVIDIA's Apache-2.0 computer-use agent and CLI (v0.0.1, 16 Dec 2026) for desktop, browser, and terminal workflows on isolated VMs via OpenShell, implementing five external security controls: bounded authority, observation-bound actions, reconciliation, exact-call approvals, and evidence-gated completion.",
+      "category": "Security",
+      "layer": "AgentOps",
+      "sourceType": "Open Source",
+      "websiteUrl": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope",
+      "githubUrl": "https://github.com/NVIDIA/NOCA",
+      "logoUrl": "https://github.com/NVIDIA.png",
+      "country": "US",
+      "tags": [
+        "nvidia",
+        "noca",
+        "computer-use",
+        "security",
+        "openshell",
+        "sandbox",
+        "open-source"
+      ],
+      "icon": "Shield"
+    },
+    {
+      "id": "raycast-agents",
+      "name": "Raycast Agents",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-17",
+      "description": "Raycast's standalone macOS app for long-running coding and AI agent workflows (17 Dec 2026): prompt-to-PR with git worktrees and diff review, integrated terminal, browser use, screen awareness, MCP connectors, and shared team projects, free with existing Claude or ChatGPT subscriptions.",
+      "category": "Coding Agents",
+      "layer": "Coding",
+      "sourceType": "Commercial",
+      "websiteUrl": "https://www.raycast.com/agents",
+      "logoUrl": "https://github.com/raycast.png",
+      "country": "GB",
+      "tags": [
+        "raycast",
+        "coding-agent",
+        "macos",
+        "worktrees",
+        "mcp",
+        "claude",
+        "chatgpt"
+      ],
+      "icon": "Terminal"
     }
   ],
   "toolRepositories": {
@@ -14178,6 +14305,18 @@
     "intellect-4": {
       "repo": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
       "docs": "https://www.primeintellect.ai/blog/intellect-4"
+    },
+    "nemotron-cascade-3": {
+      "repo": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "docs": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
+    },
+    "perplexity-hydra-1-flash": {
+      "repo": "https://github.com/perplexityai/hydra",
+      "docs": "https://huggingface.co/perplexity-ai/hydra-1-flash"
+    },
+    "nvidia-noca": {
+      "repo": "https://github.com/NVIDIA/NOCA",
+      "docs": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope"
     }
   }
 }

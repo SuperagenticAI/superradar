@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T05:52:54Z",
-  "featuredWeekLabel": "14–20 December 2026",
+  "updatedAt": "2026-12-21T05:55:20Z",
+  "featuredWeekLabel": "21–27 December 2026",
   "featuredToolIds": [
-    "gpt-6-3-astra",
     "gemini-helium",
     "mistral-5",
     "nemotron-cascade-3",
+    "perplexity-for-engineering",
     "intellect-4"
   ],
   "tools": [
@@ -12096,6 +12096,106 @@
         "chatgpt"
       ],
       "icon": "Terminal"
+    },
+    {
+      "id": "perplexity-for-engineering",
+      "name": "Perplexity for Engineering",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-17",
+      "description": "Perplexity's multi-model coding agent (17 Dec 2026) for Mac app and CLI: switches frontier models mid-task on one harness, runs tasks on laptops, workstations, or remote Linux/GPU servers via Connected Devices, pairs with persistent Teammates across web, Slack, and mobile, and tops Artificial Analysis Coding Agent Index v2.1 at 60.2.",
+      "category": "Coding Agents",
+      "layer": "Coding",
+      "sourceType": "Commercial",
+      "websiteUrl": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "logoUrl": "https://www.perplexity.ai/favicon.ico",
+      "country": "US",
+      "tags": [
+        "perplexity",
+        "coding-agent",
+        "cli",
+        "multi-model",
+        "teammates",
+        "remote-compute"
+      ],
+      "icon": "Terminal"
+    },
+    {
+      "id": "qvac-grid",
+      "name": "QVAC Grid",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-18",
+      "description": "Tether QVAC's Apache-2.0 open-source LLM inference engine (18 Dec 2026), written in C++ with no Python serving overhead and an OpenAI-compatible API for dedicated NVIDIA H100 and B300 GPUs: reports 7,568 tok/s at 64 concurrent users on 8x H100 (24% faster than vLLM, 39% faster than SGLang) and 14,672 tok/s on 8x B300.",
+      "category": "Inference Engines",
+      "layer": "AgentOps",
+      "sourceType": "Open Source",
+      "websiteUrl": "https://qvac.tether.io/products/grid",
+      "githubUrl": "https://github.com/tetherto/qvac-grid",
+      "logoUrl": "https://github.com/tetherto.png",
+      "tags": [
+        "qvac",
+        "tether",
+        "inference-engine",
+        "cpp",
+        "nvidia",
+        "h100",
+        "b300",
+        "apache-2-0",
+        "openai-compatible"
+      ],
+      "icon": "ServerCog"
+    },
+    {
+      "id": "google-spannercg",
+      "name": "Google SpannerCG",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-18",
+      "description": "Google Cloud's MIT-licensed code-graph indexer and MCP server (18 Dec 2026) that indexes repositories into Cloud Spanner for deterministic code navigation and impact analysis in Claude Code, Google Antigravity, and OpenAI Codex, cutting agent token usage by up to 50% and tool calls by up to 65%.",
+      "category": "Knowledge Graphs",
+      "layer": "Knowledge",
+      "sourceType": "Open Source",
+      "websiteUrl": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "githubUrl": "https://github.com/cloudspannerecosystem/spannercg",
+      "logoUrl": "https://github.com/cloudspannerecosystem.png",
+      "country": "US",
+      "tags": [
+        "google-cloud",
+        "spanner",
+        "code-graph",
+        "mcp",
+        "coding-agents",
+        "mit"
+      ],
+      "icon": "Network"
+    },
+    {
+      "id": "inkling-interaction",
+      "name": "Inkling Interaction",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-17",
+      "description": "Thinking Machines Lab's real-time multimodal interaction model (17 Dec 2026), live in its playground with an Interaction API waitlist: stays always-on across speech, vision, and user activity while forking parallel streams for agentic tasks and merging results back into the live conversation.",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Closed Source",
+      "websiteUrl": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "logoUrl": "https://thinkingmachines.ai/favicon.ico",
+      "country": "US",
+      "tags": [
+        "thinking-machines",
+        "inkling",
+        "multimodal",
+        "real-time",
+        "full-duplex",
+        "parallel-agents"
+      ],
+      "icon": "Brain"
     }
   ],
   "toolRepositories": {
@@ -14317,6 +14417,14 @@
     "nvidia-noca": {
       "repo": "https://github.com/NVIDIA/NOCA",
       "docs": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope"
+    },
+    "qvac-grid": {
+      "repo": "https://github.com/tetherto/qvac-grid",
+      "docs": "https://qvac.tether.io/blog/introducing-qvac-grid"
+    },
+    "google-spannercg": {
+      "repo": "https://github.com/cloudspannerecosystem/spannercg",
+      "docs": "https://docs.cloud.google.com/spanner/docs/graph/overview"
     }
   }
 }

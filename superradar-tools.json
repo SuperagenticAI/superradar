@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-21T05:55:20Z",
+  "updatedAt": "2026-12-22T05:50:33Z",
   "featuredWeekLabel": "21–27 December 2026",
   "featuredToolIds": [
-    "gemini-helium",
-    "mistral-5",
-    "nemotron-cascade-3",
-    "perplexity-for-engineering",
-    "intellect-4"
+    "claude-opus-5-6",
+    "gpt-ada",
+    "gpt-6-2-cyber",
+    "kimi-k3-2-flash",
+    "gemini-helium"
   ],
   "tools": [
     {
@@ -12196,6 +12196,159 @@
         "parallel-agents"
       ],
       "icon": "Brain"
+    },
+    {
+      "id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "state": "Adopt",
+      "new": true,
+      "trending": true,
+      "highlighted": true,
+      "releaseDate": "2026-12-21",
+      "description": "Anthropic's flagship Claude 5.6 model (21 Dec 2026) for agentic coding, deep analysis, vision, spatial reasoning, and 3D Builds: 1M context at $4/$20 per 1M input/output tokens, GA as claude-opus-5-6 across Claude, AWS, Google Cloud, Microsoft Foundry, and GitHub Copilot.",
+      "category": "Coding Models",
+      "layer": "Coding",
+      "sourceType": "Commercial",
+      "websiteUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "githubUrl": "https://github.com/anthropics",
+      "logoUrl": "https://github.com/anthropics.png",
+      "country": "US",
+      "tags": [
+        "claude-opus-5-6",
+        "opus-5-6",
+        "claude-5-6",
+        "anthropic",
+        "agentic-coding",
+        "1m-context"
+      ],
+      "icon": "Code"
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "highlighted": true,
+      "releaseDate": "2026-12-21",
+      "description": "Anthropic's mid-tier Claude 5.6 model (21 Dec 2026) for high-volume coding and everyday agentic work: 1M context at $2/$10 per 1M input/output tokens, new default on claude.ai Free, and GA as claude-sonnet-5-6 across Claude, AWS, Google Cloud, Microsoft Foundry, and GitHub Copilot.",
+      "category": "Coding Models",
+      "layer": "Coding",
+      "sourceType": "Commercial",
+      "websiteUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "githubUrl": "https://github.com/anthropics",
+      "logoUrl": "https://github.com/anthropics.png",
+      "country": "US",
+      "tags": [
+        "claude-sonnet-5-6",
+        "sonnet-5-6",
+        "claude-5-6",
+        "anthropic",
+        "agentic-coding",
+        "1m-context"
+      ],
+      "icon": "Code"
+    },
+    {
+      "id": "gpt-ada",
+      "name": "GPT-Ada (OpenAI Voyager)",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "highlighted": true,
+      "releaseDate": "2026-12-21",
+      "description": "OpenAI's frontier model (21 Dec 2026) debuting in OpenAI Voyager for complex long-horizon software, silicon, and systems engineering: designed a 64-bit RISC-V CPU core, coordinated ~70 agents to build a JS engine in two days, and entered private preview in Codex, the OpenAI API, and GitHub Copilot.",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Closed Source",
+      "websiteUrl": "https://openai.com/index/voyager/",
+      "logoUrl": "https://openai.com/favicon.ico",
+      "country": "US",
+      "tags": [
+        "openai",
+        "gpt-ada",
+        "voyager",
+        "frontier",
+        "coding",
+        "agents",
+        "systems-engineering"
+      ],
+      "icon": "Brain"
+    },
+    {
+      "id": "gpt-6-2-cyber",
+      "name": "GPT-6.2 Cyber",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "highlighted": true,
+      "releaseDate": "2026-12-21",
+      "description": "OpenAI's autonomous cybersecurity model (21 Dec 2026) for finding exploits, patching compiled binaries and firmware, and red-teaming fixes without source code: achieves 82.7% arbitrary code execution on ExploitBench Plus with 5x fewer output tokens than Gemini Titanium, live on Daybreak Red and Amazon Bedrock.",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Closed Source",
+      "websiteUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "logoUrl": "https://openai.com/favicon.ico",
+      "country": "US",
+      "tags": [
+        "openai",
+        "gpt-6-2-cyber",
+        "cybersecurity",
+        "daybreak-red",
+        "exploitbench",
+        "defenders"
+      ],
+      "icon": "Shield"
+    },
+    {
+      "id": "kimi-k3-2-flash",
+      "name": "Kimi K3.2 Flash",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "highlighted": true,
+      "releaseDate": "2026-12-22",
+      "description": "Moonshot AI's first Flash-tier model (22 Dec 2026) for fast, low-cost coding, reasoning, and agentic work: 1M context with native image and video input, scores 43 on the AA Intelligence Index, live across Kimi products with $0.30/$1.20 per 1M token API and open weights rolling out soon.",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Closed Source",
+      "websiteUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "githubUrl": "https://github.com/MoonshotAI",
+      "logoUrl": "https://github.com/MoonshotAI.png",
+      "country": "CN",
+      "tags": [
+        "kimi",
+        "kimi-k3-2-flash",
+        "moonshot-ai",
+        "flash",
+        "1m-context",
+        "multimodal",
+        "coding"
+      ],
+      "icon": "Zap"
+    },
+    {
+      "id": "subq-savant-1-5",
+      "name": "SubQ Savant 1.5",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "highlighted": true,
+      "releaseDate": "2026-12-21",
+      "description": "Subquadratic's long-context reasoning and coding model (21 Dec 2026) with a 4M-token context window, tool calling, and structured outputs: scores 51.3 on the AA Coding Agent Index and #1 (73.7%) on SWE-Atlas-QnA-AA, live on Subquadratic API, OpenRouter, and Vercel AI Gateway.",
+      "category": "Coding Models",
+      "layer": "Coding",
+      "sourceType": "Closed Source",
+      "websiteUrl": "https://docs.subq.ai/using-the-api/models/",
+      "tags": [
+        "subquadratic",
+        "subq-savant-1-5",
+        "4m-context",
+        "long-context",
+        "coding-model",
+        "reasoning"
+      ],
+      "icon": "Code"
     }
   ],
   "toolRepositories": {
@@ -14425,6 +14578,26 @@
     "google-spannercg": {
       "repo": "https://github.com/cloudspannerecosystem/spannercg",
       "docs": "https://docs.cloud.google.com/spanner/docs/graph/overview"
+    },
+    "claude-opus-5-6": {
+      "repo": "https://github.com/anthropics",
+      "docs": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "claude-sonnet-5-6": {
+      "repo": "https://github.com/anthropics",
+      "docs": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "gpt-ada": {
+      "repo": "https://github.com/openai",
+      "docs": "https://openai.com/index/voyager/"
+    },
+    "gpt-6-2-cyber": {
+      "repo": "https://github.com/openai",
+      "docs": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    "kimi-k3-2-flash": {
+      "repo": "https://github.com/MoonshotAI",
+      "docs": "https://www.kimi.ai/blog/kimi-k3-2-flash"
     }
   }
 }

@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-22T05:50:33Z",
+  "updatedAt": "2026-12-26T05:57:14Z",
   "featuredWeekLabel": "21–27 December 2026",
   "featuredToolIds": [
     "claude-opus-5-6",
     "gpt-ada",
-    "gpt-6-2-cyber",
-    "kimi-k3-2-flash",
-    "gemini-helium"
+    "glm-5-4",
+    "ling-3-3-flash",
+    "hy4-1-flash"
   ],
   "tools": [
     {
@@ -11517,17 +11517,17 @@
     {
       "id": "glm-5-4",
       "name": "GLM-5.4",
-      "state": "Assess",
+      "state": "Trial",
       "new": true,
       "trending": true,
       "highlighted": true,
       "releaseDate": "2026-11-23",
-      "description": "Z.ai (Zhipu) GLM-5.4 (23 Nov 2026): successor to GLM-5.3, announced by Z.ai lead Zixuan Li as live for all GLM Coding Plan users, adding vision and stronger all-round coding. Zhipu's official user-group notice says it comes from three months of scaling its Loop Transformer approach and model size; the Coding Plan lists it with a 1M context. Use glm-5.4 (glm-5.4[1m] in Claude Code); weekly-quota users get 50% more quota than on GLM-5.3. No official benchmarks or open weights yet.",
+      "description": "Z.ai (Zhipu) GLM-5.4 (23 Nov 2026; open weights 23 Dec 2026): 754B flagship model built on the Loop Transformer architecture with vision, 1M context, and generalized agentic coding. Originally launched for GLM Coding Plan users, Z.ai published open weights on Hugging Face on 23 Dec 2026 with SGLang, vLLM, TokenSpeed, and Transformers deployment support under a custom open-weight license.",
       "category": "Foundational Models",
       "layer": "Models",
-      "sourceType": "Commercial",
-      "websiteUrl": "https://x.com/ZixuanLi_/status/2124719275864670681",
-      "githubUrl": null,
+      "sourceType": "Open Weights",
+      "websiteUrl": "https://huggingface.co/zai-org/GLM-5.4",
+      "githubUrl": "https://huggingface.co/zai-org/GLM-5.4",
       "country": "CN",
       "logoUrl": "https://github.com/zai-org.png",
       "tags": [
@@ -11538,9 +11538,10 @@
         "vision",
         "1m-context",
         "agentic-coding",
-        "glm-coding-plan"
+        "open-weights"
       ],
-      "icon": "Brain"
+      "icon": "Brain",
+      "lastUpdate": "2026-12-23"
     },
     {
       "id": "claude-ship",
@@ -12349,6 +12350,89 @@
         "reasoning"
       ],
       "icon": "Code"
+    },
+    {
+      "id": "pi-roam",
+      "name": "Pi Roam",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-21",
+      "description": "Earendil's self-hosted, multiplayer open-source agent platform (public alpha, 21 Dec 2026): built on Pi Durable and Chord as a plugin-driven web and desktop workspace where teams share live coding and general agent sessions and agents write their own plugins; MIT-licensed in the Pi monorepo.",
+      "category": "Agent Frameworks",
+      "layer": "Frameworks",
+      "sourceType": "Open Source",
+      "websiteUrl": "https://pi.dev/roam",
+      "githubUrl": "https://github.com/earendil-works/pi/tree/main/apps/roam",
+      "logoUrl": "https://github.com/earendil-works.png",
+      "tags": [
+        "pi-roam",
+        "pi",
+        "earendil",
+        "agent-os",
+        "self-hosted",
+        "multiplayer",
+        "plugins",
+        "coding-agent"
+      ],
+      "icon": "Bot"
+    },
+    {
+      "id": "hy4-1-flash",
+      "name": "Hy4.1 Flash",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "highlighted": true,
+      "releaseDate": "2026-12-24",
+      "description": "Tencent Hunyuan's open-weight multimodal MoE (24 Dec 2026): 220B total parameters (including 64B Engram) with 12B active per token, native text and image inputs, 1M-token context, BF16 and INT4 weights on Hugging Face, and day-zero vLLM, SGLang, and DFly2.1 speculative decoding support under the Tencent Hy License.",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Open Weights",
+      "websiteUrl": "https://huggingface.co/tencent/Hy4.1-flash",
+      "githubUrl": "https://huggingface.co/tencent/Hy4.1-flash",
+      "country": "CN",
+      "logoUrl": "https://github.com/tencent.png",
+      "tags": [
+        "hy4-1-flash",
+        "tencent",
+        "hunyuan",
+        "moe",
+        "open-weights",
+        "multimodal",
+        "1m-context",
+        "agentic"
+      ],
+      "icon": "Brain"
+    },
+    {
+      "id": "ling-3-3-flash",
+      "name": "Ling-3.3-flash",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "highlighted": true,
+      "releaseDate": "2026-12-25",
+      "description": "Ant Group inclusionAI's MIT-licensed native multimodal MoE (25 Dec 2026): 560B total parameters with 25B active per token, text, image, and video inputs in a 1M-token context, scoring 41 on Artificial Analysis Intelligence Index v5.1.1 (+11 over Ling-3.2-flash) and 78.7 on AutomationBench-AA, with block-FP8 weights and vLLM/DSpark support.",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Open Weights",
+      "websiteUrl": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "githubUrl": "https://github.com/inclusionAI",
+      "country": "CN",
+      "logoUrl": "https://github.com/inclusionAI.png",
+      "tags": [
+        "ling-3-3-flash",
+        "ling",
+        "inclusionai",
+        "ant-group",
+        "moe",
+        "open-weights",
+        "mit",
+        "multimodal",
+        "1m-context"
+      ],
+      "icon": "Brain"
     }
   ],
   "toolRepositories": {
@@ -14598,6 +14682,22 @@
     "kimi-k3-2-flash": {
       "repo": "https://github.com/MoonshotAI",
       "docs": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    "glm-5-4": {
+      "repo": "https://huggingface.co/zai-org/GLM-5.4",
+      "docs": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    "pi-roam": {
+      "repo": "https://github.com/earendil-works/pi/tree/main/apps/roam",
+      "docs": "https://pi.dev/roam"
+    },
+    "hy4-1-flash": {
+      "repo": "https://huggingface.co/tencent/Hy4.1-flash",
+      "docs": "https://huggingface.co/tencent/Hy4.1-flash"
+    },
+    "ling-3-3-flash": {
+      "repo": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "docs": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
     }
   }
 }

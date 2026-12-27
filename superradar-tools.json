@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:57:14Z",
+  "updatedAt": "2026-12-27T05:50:55Z",
   "featuredWeekLabel": "21–27 December 2026",
   "featuredToolIds": [
     "claude-opus-5-6",
@@ -12433,6 +12433,59 @@
         "1m-context"
       ],
       "icon": "Brain"
+    },
+    {
+      "id": "agensh",
+      "name": "Agensh 1.5",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-15",
+      "description": "Microsoft Research's MIT-licensed, self-organized multi-agent harness (v1.5, 15 Dec 2026) that scales to 1,024 coding agents with no central orchestrator, using Copilot, Codex, Claude Code or Pi as single-agent backends; v1.5 shows 16-agent teams beating a single agent on the cost-performance Pareto frontier on the hardest ProgramBench tasks.",
+      "category": "Multi-Agent Orchestration",
+      "layer": "Frameworks",
+      "sourceType": "Open Source",
+      "websiteUrl": "https://agens-harness.github.io/project/v1-5/",
+      "githubUrl": "https://github.com/microsoft/Agensh",
+      "logoUrl": "https://github.com/microsoft.png",
+      "country": "US",
+      "tags": [
+        "agensh",
+        "microsoft",
+        "microsoft-research",
+        "multi-agent",
+        "harness",
+        "coding-agents",
+        "open-source",
+        "mit"
+      ],
+      "icon": "Users"
+    },
+    {
+      "id": "flashcua",
+      "name": "FlashCUA",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-22",
+      "description": "Carnegie Mellon's Apache-2.0 open-source stack (22 Dec 2026) that turns off-the-shelf vision-language models into real-time computer-use agents without training, running Qwen4-35B-A3B at about 100 ms end-to-end latency per turn on a single B300 GPU.",
+      "category": "Web, Browser & API",
+      "layer": "Frameworks",
+      "sourceType": "Open Source",
+      "websiteUrl": "https://cmu-l3.github.io/blog/2026/flashcua/",
+      "githubUrl": "https://github.com/Pranjal2041/FlashCUA",
+      "logoUrl": "https://github.com/Pranjal2041.png",
+      "country": "US",
+      "tags": [
+        "flashcua",
+        "cmu",
+        "computer-use",
+        "vlm",
+        "real-time",
+        "open-source",
+        "qwen4"
+      ],
+      "icon": "Zap"
     }
   ],
   "toolRepositories": {
@@ -14698,6 +14751,14 @@
     "ling-3-3-flash": {
       "repo": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "docs": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+    },
+    "agensh": {
+      "repo": "https://github.com/microsoft/Agensh",
+      "docs": "https://aka.ms/Agensh"
+    },
+    "flashcua": {
+      "repo": "https://github.com/Pranjal2041/FlashCUA",
+      "docs": "https://cmu-l3.github.io/blog/2026/flashcua/"
     }
   }
 }

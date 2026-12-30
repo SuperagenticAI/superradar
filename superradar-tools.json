@@ -1,14 +1,65 @@
 {
-  "updatedAt": "2026-12-28T05:54:07Z",
+  "updatedAt": "2026-12-30T05:53:42Z",
   "featuredWeekLabel": "28 December 2026–3 January 2027",
   "featuredToolIds": [
+    "minicpm-o-5-5",
     "claude-opus-5-6",
     "gpt-ada",
     "glm-5-4",
-    "ling-3-3-flash",
-    "hy4-1-flash"
+    "step-code"
   ],
   "tools": [
+    {
+      "id": "minicpm-o-5-5",
+      "name": "MiniCPM-o 5.5",
+      "state": "Trial",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-29",
+      "description": "OpenBMB's Apache-2.0 native full-duplex omni-modal agent model (API 23 Dec, open weights 29 Dec 2026): a 35B-A3B MoE that keeps watching live video and audio while speaking, reasoning and calling tools, with DuFlex harness configuration and AgentBus delegation to background agents such as Codex and Claude Code; runs locally on an M4 iPad and on vLLM, SGLang-Omni and llama.cpp.",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Open Weights",
+      "websiteUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "githubUrl": "https://github.com/OpenBMB/MiniCPM-o",
+      "country": "CN",
+      "logoUrl": "https://github.com/OpenBMB.png",
+      "tags": [
+        "minicpm-o",
+        "openbmb",
+        "omni-modal",
+        "full-duplex",
+        "agent-model",
+        "moe",
+        "open-weights",
+        "on-device"
+      ],
+      "icon": "Cpu"
+    },
+    {
+      "id": "step-code",
+      "name": "Step Code",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-28",
+      "description": "StepFun's AI coding agent as a macOS/Windows desktop app (launched 28 Dec 2026) and a CLI: reads and edits files, runs commands and verifies results in local and SSH-connected remote projects, with parallel sub-agents for long-horizon multi-file tasks and free starter credits without a subscription.",
+      "category": "Coding Agents",
+      "layer": "Coding",
+      "sourceType": "Commercial",
+      "websiteUrl": "https://platform.stepfun.ai/docs/en/step-code/overview",
+      "country": "CN",
+      "logoUrl": "https://github.com/stepfun-ai.png",
+      "tags": [
+        "step-code",
+        "stepfun",
+        "coding-agent",
+        "desktop",
+        "cli",
+        "subagents"
+      ],
+      "icon": "Terminal"
+    },
     {
       "id": "qwen4-35b-a3b",
       "name": "Qwen4-35B-A3B",

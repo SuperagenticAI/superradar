@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-30T05:53:42Z",
+  "updatedAt": "2026-12-31T05:53:31Z",
   "featuredWeekLabel": "28 December 2026–3 January 2027",
   "featuredToolIds": [
     "minicpm-o-5-5",
     "claude-opus-5-6",
     "gpt-ada",
-    "glm-5-4",
-    "step-code"
+    "xing4-1-flash",
+    "glm-5-4"
   ],
   "tools": [
     {
@@ -12537,6 +12537,60 @@
         "qwen4"
       ],
       "icon": "Zap"
+    },
+    {
+      "id": "xing4-1-flash",
+      "name": "Xing4.1-Flash",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-30",
+      "description": "China Telecom TeleAI's Apache-2.0 open-weight coding and agent model (weights on Hugging Face 30 Dec 2026): a 285B sparse MoE with 17B active per token and native 1M-token context, trained on 8,192 Ascend 910C chips with MindSpore, scoring 65.6 on SWE-Bench ProMax and built to drive Codex, OpenCode and Claude Code, with Transformers, SGLang and vLLM support.",
+      "category": "Coding Models",
+      "layer": "Models",
+      "sourceType": "Open Weights",
+      "websiteUrl": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+      "country": "CN",
+      "logoUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/6aa34f2f5ec784ce957e676c/angTXuIMG8HXfXRSf6E2K.png",
+      "tags": [
+        "xing4-1-flash",
+        "xing",
+        "china-telecom",
+        "teleai",
+        "moe",
+        "open-weights",
+        "apache-2-0",
+        "coding",
+        "agentic",
+        "1m-context"
+      ],
+      "icon": "Brain"
+    },
+    {
+      "id": "cube-sandbox",
+      "name": "Cube Sandbox",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "description": "Tencent Cloud's open-source sandbox platform for AI agents (open-sourced April 2026; 1.0 GA previewed 31 Dec 2026): RustVMM/KVM microVMs with a dedicated kernel per sandbox and sub-60 ms cold starts, plus persistent workspaces, live snapshots with parallel cloning and rollback, cross-node recovery, OpenTelemetry observability and single-node, Kubernetes or offline deployment, with Python, Node and Go SDKs.",
+      "category": "Sandbox",
+      "layer": "AgentOps",
+      "sourceType": "Open Source",
+      "websiteUrl": "https://cubesandbox.com",
+      "githubUrl": "https://github.com/TencentCloud/CubeSandbox",
+      "country": "CN",
+      "logoUrl": "https://github.com/TencentCloud.png",
+      "tags": [
+        "cube-sandbox",
+        "tencent-cloud",
+        "sandbox",
+        "microvm",
+        "kvm",
+        "agent-infrastructure",
+        "snapshots",
+        "open-source"
+      ],
+      "icon": "Shield"
     }
   ],
   "toolRepositories": {

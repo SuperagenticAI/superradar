@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-31T05:53:31Z",
+  "updatedAt": "2027-01-01T05:47:58Z",
   "featuredWeekLabel": "28 December 2026–3 January 2027",
   "featuredToolIds": [
-    "minicpm-o-5-5",
+    "grok-5",
+    "river-1-base",
     "claude-opus-5-6",
     "gpt-ada",
-    "xing4-1-flash",
-    "glm-5-4"
+    "minicpm-o-5-5"
   ],
   "tools": [
     {
@@ -12591,6 +12591,53 @@
         "open-source"
       ],
       "icon": "Shield"
+    },
+    {
+      "id": "grok-5",
+      "name": "Grok 5",
+      "state": "Assess",
+      "highlighted": true,
+      "trending": true,
+      "new": true,
+      "releaseDate": "2026-12-31",
+      "description": "SpaceXSI's new frontier model for coding, engineering and knowledge work, launched in beta on 31 Dec 2026: 60 on the Artificial Analysis Intelligence Index, first-party leads on TeslaBench (85.3%), SWE-Marathon (85.0%) and FrontierRSI, with API pricing 50% off and higher usage limits during a beta that developers apply to join.",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Closed Source",
+      "websiteUrl": "https://spacexsi.com/news/grok-5",
+      "country": "US",
+      "icon": "Brain",
+      "tags": [
+        "grok-5",
+        "spacexsi",
+        "frontier-model",
+        "coding",
+        "agents",
+        "beta"
+      ]
+    },
+    {
+      "id": "river-1-base",
+      "name": "River-1-Base",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2026-12-31",
+      "description": "River AI's open-weight base model (Hugging Face, 31 Dec 2026): a 2.66T-parameter MoE with 52.8B active per token (about 50x sparsity, 1,536 experts per layer) and native 1M-token context, pretrained on 15.42T tokens across 2,304 NVIDIA GB300s by a four-person team in about 60 days, released under the permissive River Open Model License as a raw base model for post-training.",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Open Weights",
+      "websiteUrl": "https://river.ai/river-1-base",
+      "country": "US",
+      "icon": "Brain",
+      "tags": [
+        "river-1-base",
+        "river-ai",
+        "moe",
+        "open-weights",
+        "base-model",
+        "1m-context"
+      ]
     }
   ],
   "toolRepositories": {
@@ -14864,6 +14911,14 @@
     "flashcua": {
       "repo": "https://github.com/Pranjal2041/FlashCUA",
       "docs": "https://cmu-l3.github.io/blog/2026/flashcua/"
+    },
+    "grok-5": {
+      "repo": "https://spacexsi.com/news/grok-5",
+      "docs": "https://spacexsi.com/news/grok-5"
+    },
+    "river-1-base": {
+      "repo": "https://huggingface.co/riverai-org/River-1-Base",
+      "docs": "https://river.ai/river-1-base"
     }
   }
 }

@@ -1,14 +1,37 @@
 {
-  "updatedAt": "2027-01-01T05:47:58Z",
+  "updatedAt": "2027-01-02T05:50:59Z",
   "featuredWeekLabel": "28 December 2026–3 January 2027",
   "featuredToolIds": [
     "grok-5",
     "river-1-base",
+    "neo-flash-base",
     "claude-opus-5-6",
-    "gpt-ada",
-    "minicpm-o-5-5"
+    "gpt-ada"
   ],
   "tools": [
+    {
+      "id": "neo-flash-base",
+      "name": "Neo-Flash-Base",
+      "state": "Assess",
+      "new": true,
+      "trending": true,
+      "releaseDate": "2027-01-01",
+      "description": "Arcee AI's second-generation open-weight base model (Hugging Face, 1 Jan 2027): a looped, ultra-sparse 426B MoE with 7.04B active parameters per pass (144x expert sparsity), its middle 24 layers run three times for 96 effective layers, 512K context and 40% code in pretraining to target agentic coding; released alongside the 206B Neo-Lite-Base (65T tokens) under OpenMDW 1.1.",
+      "category": "Foundational Models",
+      "layer": "Models",
+      "sourceType": "Open Weights",
+      "websiteUrl": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "country": "US",
+      "icon": "Brain",
+      "tags": [
+        "neo-flash-base",
+        "arcee-ai",
+        "moe",
+        "open-weights",
+        "base-model",
+        "looped-transformer"
+      ]
+    },
     {
       "id": "minicpm-o-5-5",
       "name": "MiniCPM-o 5.5",
